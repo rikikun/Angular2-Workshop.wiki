@@ -1,0 +1,13 @@
+* Install
+
+npm install -g angular-cli
+
+
+* Init Project
+
+ng new Angular2-Workshop
+
+
+* Run Project
+
+npm start
