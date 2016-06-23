@@ -1,7 +1,5 @@
 * Install
-
 npm install -g angular-cli
-
 
 * Init Project
 
